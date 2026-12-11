@@ -47,12 +47,12 @@
 
 ## 2-Minute Loom Speaking Script (OneFusion)
 
-- **0:00 – 0:30 | Intro:**  
-  *"Hi Saurav, I'm Dnyandeo. Today I'm walking you through **OneFusion**, a multi-service lifestyle and travel platform I built with Next.js, React, and Tailwind CSS. It covers 8 verticals—events, travel, wellness, accommodation, and more—all powered by REST APIs via Axios."*
-- **0:30 – 1:15 | Proud Decision:**  
-  *"The decision I'm proudest of is building a modular, reusable component system paired with image lazy-loading and CDN caching. That helped us hit an 80+ Lighthouse score, sub-0.4s FCP, and 100/100 SEO on desktop even with 8 service verticals."*
-- **1:15 – 2:00 | What I'd Change Now:**  
-  *"If I rebuilt it today, I'd move non-interactive sections into Next.js Server Components so mobile users download less JavaScript, use `next/image` priority preloading on hero banners, and add Core Web Vitals tracking on booking flows. Thanks for watching!"*
+- **0:00 – 0:25 | Intro (Stay on the homepage):**  
+  *"Hi Saurav, my name is Dnyandeo. Today I am showing you **OneFusion**, a travel and lifestyle website I worked on. We were a team of four developers—three handled the backend, and I built the entire frontend by myself using Next.js, React, Tailwind CSS, and Axios."*
+- **0:25 – 1:10 | Proud Decision (Scroll slowly through the page and cards):**  
+  *"One decision I am proud of is how I built reusable components and responsive layouts with Tailwind CSS. Because this platform has many sections—like banners, events, and trip tools—I created clean, reusable cards and layouts instead of repeating code. That made it much easier to build new pages fast and keep the design clean on both laptop and mobile."*
+- **1:10 – 1:50 | One Thing I'd Change Now:**  
+  *"One thing I would change today is when the signup popup appears. Right now, it opens automatically as soon as the page loads, which interrupts the user. I would keep the screen clean on load and only open the signup popup when the user clicks a button. Thank you for watching!"*
 
 ---
 
