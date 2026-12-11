@@ -54,7 +54,7 @@ I faced a responsive layout issue on one of my project pages. The layout looked 
 
 ## 4. Short Video (2-Minute Loom Script for OneFusion)
 
-**Loom Link:** `[Record & paste your 2-min Loom link here]`
+**Video Link:** https://drive.google.com/file/d/1YCC6fgUrfjkrtEJZSlIfOiFROHqfau_L/view?usp=sharing
 
 > **0:00 – 0:30 | Intro & Overview**  
 > *"Hi Saurav, I'm Dnyandeo. Today I'm walking you through **OneFusion**, a multi-service lifestyle and travel platform I built with Next.js, React, and Tailwind CSS. It covers 8 different service verticals—like events, travel, wellness, and accommodation—all powered by REST APIs through Axios."*

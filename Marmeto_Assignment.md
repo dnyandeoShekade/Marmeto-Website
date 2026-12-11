@@ -27,7 +27,7 @@
 > I faced a responsive layout issue on one of my project pages. The layout looked fine on desktop, but some content containers became too wide and misaligned on mobile and tablet screens. The actual cause was fixed-width styling that did not adapt to smaller screen sizes. I used Chrome DevTools to test different screen sizes and inspect the problematic elements. I fixed the issue by replacing fixed widths with responsive Tailwind CSS classes like `w-full`, `md:w-10/12`, and `lg:w-9/12`, along with `mx-auto` to keep the content centered.
 >
 > **4. Short video (2 min Loom)**
-> - **Loom link:** `[Record & paste your 2-min Loom link here]`
+> - **Video link:** https://drive.google.com/file/d/1YCC6fgUrfjkrtEJZSlIfOiFROHqfau_L/view?usp=sharing
 >
 > **5. AI in your work**
 > I use AI tools like Antigravity, Claude Code, Kiro, GitHub Copilot, and Cline as coding assistants. They help me with code suggestions, component development, debugging, and understanding errors. I don't blindly copy AI-generated code. I review it, understand the logic, and test it before implementation. I use AI to improve productivity while keeping control of the development process.
