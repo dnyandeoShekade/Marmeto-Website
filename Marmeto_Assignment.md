@@ -19,9 +19,9 @@
 > *(Attached: `proof-1-render-blocking.png` and `proof-2-unused-js-css.png`)*
 >
 > **2. Your work**
-> - **Live link:** `[Paste your OneFusion Live Link here]`
-> - **My part:** I built the complete frontend for **OneFusion** using Next.js, React.js, and Tailwind CSS across 8 service verticals (events, travel, accommodation, wellness, healthcare, fitness, transportation, and merchandise) with reusable, responsive components. I integrated REST APIs (via Axios) for dynamic service data, booking flows, and authentication UI, and optimized desktop performance to an 80+ Lighthouse score, sub-0.4s FCP, and 100/100 SEO through modular architecture, image lazy-loading, and CDN caching.
-> - **What I would improve today:** With 8 verticals, I would push mobile and desktop performance to 90+ by moving more non-interactive sections to Next.js Server Components to shrink client-side JS, using `next/image` with `priority` preloading for hero assets to improve mobile LCP, and adding structured Core Web Vitals and funnel-tracking events on booking flows.
+> - **Live link:** https://www.myonefusion.com
+> - **My part:** OneFusion was a 4-developer team project (3 backend, 1 frontend). I independently built all the frontend pages using Next.js, React.js, and Tailwind CSS—creating reusable components, responsive layouts, and integrating backend REST APIs with Axios.
+> - **What I would improve today:** Based on a fresh PageSpeed check (Mobile 55, LCP 8.3 s, CLS 0.287), I would: (1) remove `loading="lazy"` and add `priority` on above-the-fold images plus `sizes` for smaller mobile payloads, (2) add fixed skeleton heights and move initial banner/event fetching to Next.js Server Components to eliminate layout shifts, (3) defer Google Maps, GTM, and Facebook Pixel (`557 KiB` unused JS) with `lazyOnload`/dynamic imports, and (4) fix mobile horizontal overflow and remove auto-triggered signup/notification popups on load.
 >
 > **3. A real bug**
 > I faced a responsive layout issue on one of my project pages. The layout looked fine on desktop, but some content containers became too wide and misaligned on mobile and tablet screens. The actual cause was fixed-width styling that did not adapt to smaller screen sizes. I used Chrome DevTools to test different screen sizes and inspect the problematic elements. I fixed the issue by replacing fixed widths with responsive Tailwind CSS classes like `w-full`, `md:w-10/12`, and `lg:w-9/12`, along with `mx-auto` to keep the content centered.
@@ -53,3 +53,16 @@
   *"The decision I'm proudest of is building a modular, reusable component system paired with image lazy-loading and CDN caching. That helped us hit an 80+ Lighthouse score, sub-0.4s FCP, and 100/100 SEO on desktop even with 8 service verticals."*
 - **1:15 – 2:00 | What I'd Change Now:**  
   *"If I rebuilt it today, I'd move non-interactive sections into Next.js Server Components so mobile users download less JavaScript, use `next/image` priority preloading on hero banners, and add Core Web Vitals tracking on booking flows. Thanks for watching!"*
+
+---
+
+## OneFusion Live Audit (`https://www.myonefusion.com`) & How to Solve It
+
+- **Mobile:** Performance **55/100** | LCP **8.3 s** | CLS **0.287** | FCP **1.2 s** | TBT **120 ms** | SEO **100**
+- **Desktop:** Performance **74/100** | LCP **1.8 s** | CLS **0.233** | FCP **0.3 s** | TBT **70 ms** | SEO **100**
+
+1. **Slow Mobile LCP (8.3 s):** Remove `loading="lazy"` from above-the-fold images, add `priority` on Next.js `<Image />` for hero/LCP assets, and fetch initial banner/event data on the server (SSR / Server Components).
+2. **Layout Shifts (CLS 0.287 Mobile / 0.233 Desktop):** Add fixed `min-height` or `aspect-ratio` skeleton placeholders for dynamic sections (`"Your Trip Toolkit"`, banners, events) and set explicit `width` and `height` on `<Image />` (including `OneFusion Logo`).
+3. **557 KiB Unused JavaScript:** Dynamically import Google Maps (`395.8 KiB`) only when needed, and load Google Tag Manager (`490.6 KiB`) and Facebook Pixel (`177.3 KiB`) with `<Script strategy="lazyOnload" />`.
+4. **Oversized Images & `http/1.1`:** Add accurate `sizes` props on `next/image` (to avoid `w=1920` images on `308px` mobile cards), and enable HTTP/2 or HTTP/3 on hosting/CDN (74 requests currently use `http/1.1`).
+5. **Mobile UX (`390×844`):** Fix horizontal overflow in DevTools, make the cookie banner a compact bottom bar, trigger the *"Create an Account"* modal only on user click, and avoid requesting notification permission on page load (`FCM: Initialization error`).

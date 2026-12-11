@@ -34,11 +34,15 @@
 
 ## 2. Your Work — OneFusion Website
 
-- **Live Link:** `[Paste your OneFusion Live Link here]`
+- **Live Link:** https://www.myonefusion.com
 - **My Part:**  
-  I built the complete frontend for **OneFusion** (a multi-service lifestyle & travel platform) using **Next.js, React.js, and Tailwind CSS** across **8 service verticals** (events, travel, accommodation, wellness, healthcare, fitness, transportation, and merchandise) with reusable, responsive components. I integrated REST APIs (via Axios) for dynamic service data, booking flows, and authentication UI, and optimized desktop performance to an **80+ Lighthouse score**, **sub-0.4s FCP**, and **100/100 SEO** through modular architecture, image lazy-loading, and CDN caching.
+  OneFusion was a 4-developer team project (3 backend, 1 frontend). I independently built all the frontend pages using **Next.js, React.js, and Tailwind CSS**—creating reusable components, responsive layouts, and integrating backend REST APIs with Axios.
 - **What I Would Improve Today:**  
-  With 8 verticals, I would push mobile and desktop performance to 90+ by moving more non-interactive sections to **Next.js Server Components** to shrink client-side JS, using `next/image` with `priority` preloading for hero assets to improve mobile LCP, and adding structured Core Web Vitals and funnel-tracking events on booking flows.
+  Based on a fresh PageSpeed check (Mobile 55, LCP 8.3 s, CLS 0.287), I would:
+  1. Remove `loading="lazy"` and add `priority` on above-the-fold images plus `sizes` for smaller mobile payloads.
+  2. Add fixed skeleton heights and move initial banner/event fetching to Next.js Server Components to eliminate layout shifts.
+  3. Defer Google Maps, GTM, and Facebook Pixel (`557 KiB` unused JS) with `lazyOnload`/dynamic imports.
+  4. Fix mobile horizontal overflow and remove auto-triggered signup/notification popups on load.
 
 ---
 
