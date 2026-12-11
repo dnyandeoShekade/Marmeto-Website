@@ -75,8 +75,10 @@ I use AI tools like Antigravity, Claude Code, Kiro, GitHub Copilot, and Cline as
 
 ## 6. Logistics
 
-- **Current CTC:** ₹3.12 LPA
-- **Expected CTC:** ₹5 LPA
-- **Notice Period:** Immediate joiner
-- **City:** Akurdi, Pune, Maharashtra
-- **₹4–5.2 LPA Fixed Range:** Yes, I confirm I am okay with the ₹4–5.2 LPA fixed range.
+> *Question: Current CTC, expected CTC, notice period, and the city you're based in. The role is remote, with a preference for tier 2/3 cities. Please also confirm you're okay with the ₹4–5.2 LPA fixed range.*
+
+1. **Current CTC:** ₹3.12 LPA
+2. **Expected CTC:** ₹5 LPA
+3. **Notice Period:** Immediate joiner
+4. **City:** Akurdi, Pune, Maharashtra
+5. **₹4–5.2 LPA Fixed Range Confirmation:** Yes, I confirm I am okay with the ₹4–5.2 LPA fixed range.

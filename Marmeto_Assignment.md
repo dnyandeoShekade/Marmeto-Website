@@ -32,12 +32,13 @@
 > **5. AI in your work**
 > I use AI tools like Antigravity, Claude Code, Kiro, GitHub Copilot, and Cline as coding assistants. They help me with code suggestions, component development, debugging, and understanding errors. I don't blindly copy AI-generated code. I review it, understand the logic, and test it before implementation. I use AI to improve productivity while keeping control of the development process.
 >
-> **6. Logistics**
-> - **Current CTC:** ₹3.12 LPA
-> - **Expected CTC:** ₹5 LPA
-> - **Notice period:** Immediate joiner
-> - **City:** Akurdi, Pune, Maharashtra
-> - **₹4–5.2 LPA fixed range:** Yes, I confirm I am okay with the ₹4–5.2 LPA fixed range.
+> **6. Logistics**  
+> *Question: Current CTC, expected CTC, notice period, and the city you're based in. Please also confirm you're okay with the ₹4–5.2 LPA fixed range.*
+> 1. **Current CTC:** ₹3.12 LPA
+> 2. **Expected CTC:** ₹5 LPA
+> 3. **Notice period:** Immediate joiner
+> 4. **City:** Akurdi, Pune, Maharashtra
+> 5. **₹4–5.2 LPA fixed range confirmation:** Yes, I confirm I am okay with the ₹4–5.2 LPA fixed range.
 >
 > Best regards,  
 > Dnyandeo Shekade
