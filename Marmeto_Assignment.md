@@ -33,11 +33,11 @@
 > I use AI tools like Antigravity, Claude Code, Kiro, GitHub Copilot, and Cline as coding assistants. They help me with code suggestions, component development, debugging, and understanding errors. I don't blindly copy AI-generated code. I review it, understand the logic, and test it before implementation. I use AI to improve productivity while keeping control of the development process.
 >
 > **6. Logistics**
-> - **Current CTC:** `[Fill in your Current CTC]`
-> - **Expected CTC:** `[Fill in your Expected CTC]`
+> - **Current CTC:** ₹3.12 LPA
+> - **Expected CTC:** ₹5 LPA
 > - **Notice period:** Immediate joiner
-> - **City:** Pune, Maharashtra
-> - **₹4–5.2 LPA fixed range:** `[Confirm: Yes, I'm okay with the ₹4–5.2 LPA fixed range]`
+> - **City:** Akurdi, Pune, Maharashtra
+> - **₹4–5.2 LPA fixed range:** Yes, I confirm I am okay with the ₹4–5.2 LPA fixed range.
 >
 > Best regards,  
 > Dnyandeo Shekade

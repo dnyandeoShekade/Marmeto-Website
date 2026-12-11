@@ -75,8 +75,8 @@ I use AI tools like Antigravity, Claude Code, Kiro, GitHub Copilot, and Cline as
 
 ## 6. Logistics
 
-- **Current CTC:** `[Fill in your Current CTC]`
-- **Expected CTC:** `[Fill in your Expected CTC]`
+- **Current CTC:** ₹3.12 LPA
+- **Expected CTC:** ₹5 LPA
 - **Notice Period:** Immediate joiner
-- **City:** Pune, Maharashtra
-- **₹4–5.2 LPA Fixed Range:** `[Confirm: Yes, I'm okay with the ₹4–5.2 LPA fixed range]`
+- **City:** Akurdi, Pune, Maharashtra
+- **₹4–5.2 LPA Fixed Range:** Yes, I confirm I am okay with the ₹4–5.2 LPA fixed range.
