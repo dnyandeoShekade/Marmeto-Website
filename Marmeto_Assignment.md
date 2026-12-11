@@ -30,8 +30,7 @@
 > - **Loom link:** `[Record & paste your 2-min Loom link here]`
 >
 > **5. AI in your work**
-> I use Cursor and Claude Code to scaffold React/Next.js components, write Tailwind layouts, and speed up refactoring, while always testing in the browser.  
-> **Wrong answer example:** While building my AI Job Portal, AI suggested a Next.js App Router snippet that caused a hydration mismatch on dynamic dates. I caught it from the browser console warning and fixed it using a client-side `useEffect`.
+> I use Antigravity, Claude Code, Kiro, GitHub Copilot, and Cline for code suggestions, components, and debugging. I never blindly copy code—I review the logic and test it first to stay in control. Once, AI gave me a Next.js snippet that caused a hydration mismatch on dynamic dates; I caught it from the browser console warning and fixed it using `useEffect`.
 >
 > **6. Logistics**
 > - **Current CTC:** `[Fill in your Current CTC]`
