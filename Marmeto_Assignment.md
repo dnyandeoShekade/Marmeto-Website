@@ -24,9 +24,7 @@
 > - **What I would improve today:** With 8 verticals, I would push mobile and desktop performance to 90+ by moving more non-interactive sections to Next.js Server Components to shrink client-side JS, using `next/image` with `priority` preloading for hero assets to improve mobile LCP, and adding structured Core Web Vitals and funnel-tracking events on booking flows.
 >
 > **3. A real bug**
-> **Symptom:** On OneFusion, switching quickly between service verticals showed old data from the previous category for a moment before flashing the new data.  
-> **Cause:** Earlier Axios API requests finished slower than newer ones and overwrote the React state (a race condition).  
-> **How I found & fixed it:** I checked the Network tab in Chrome DevTools, saw out-of-order API responses, and fixed it using an `AbortController` cleanup inside `useEffect` to cancel old requests.
+> I faced a responsive layout issue on one of my project pages. The layout looked fine on desktop, but some content containers became too wide and misaligned on mobile and tablet screens. The actual cause was fixed-width styling that did not adapt to smaller screen sizes. I used Chrome DevTools to test different screen sizes and inspect the problematic elements. I fixed the issue by replacing fixed widths with responsive Tailwind CSS classes like `w-full`, `md:w-10/12`, and `lg:w-9/12`, along with `mx-auto` to keep the content centered.
 >
 > **4. Short video (2 min Loom)**
 > - **Loom link:** `[Record & paste your 2-min Loom link here]`
